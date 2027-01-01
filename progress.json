@@ -121,16 +121,18 @@
     117,
     118,
     119,
-    120
+    120,
+    121
   ],
-  "current_day": 121,
-  "last_run": "2026-12-31T12:29:32.637640+05:30",
+  "current_day": 122,
+  "last_run": "2027-01-01T12:55:54.960666+05:30",
   "categories_completed": {
     "python": 25,
     "dsa": 30,
     "numpy": 11,
     "pandas": 22,
     "sql": 16,
-    "statistics": 16
+    "statistics": 16,
+    "data-analysis": 1
   }
 }
